@@ -62,7 +62,7 @@
 		"three": ">=0.150.0"
 	},
 	"devDependencies": {
-		"esbuild": "^0.28.1"
+		"esbuild": "^0.28.2"
 	},
 	"engines": {
 		"node": "^22.20.0 || >=24.5.0"
